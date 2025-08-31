@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\bin\Debug\net9.0\ATIVIDADE17.exe
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\bin\Debug\net9.0\ATIVIDADE17.deps.json
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\bin\Debug\net9.0\ATIVIDADE17.runtimeconfig.json
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\bin\Debug\net9.0\ATIVIDADE17.dll
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\bin\Debug\net9.0\ATIVIDADE17.pdb
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\obj\Debug\net9.0\ATIVIDADE17.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\obj\Debug\net9.0\ATIVIDADE17.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\obj\Debug\net9.0\ATIVIDADE17.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\obj\Debug\net9.0\ATIVIDADE17.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\obj\Debug\net9.0\ATIVIDADE17.dll
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\obj\Debug\net9.0\refint\ATIVIDADE17.dll
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\obj\Debug\net9.0\ATIVIDADE17.pdb
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\obj\Debug\net9.0\ATIVIDADE17.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE17\obj\Debug\net9.0\ref\ATIVIDADE17.dll

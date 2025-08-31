@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\bin\Debug\net9.0\ATIVIDADE13.exe
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\bin\Debug\net9.0\ATIVIDADE13.deps.json
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\bin\Debug\net9.0\ATIVIDADE13.runtimeconfig.json
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\bin\Debug\net9.0\ATIVIDADE13.dll
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\bin\Debug\net9.0\ATIVIDADE13.pdb
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\obj\Debug\net9.0\ATIVIDADE13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\obj\Debug\net9.0\ATIVIDADE13.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\obj\Debug\net9.0\ATIVIDADE13.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\obj\Debug\net9.0\ATIVIDADE13.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\obj\Debug\net9.0\ATIVIDADE13.dll
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\obj\Debug\net9.0\refint\ATIVIDADE13.dll
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\obj\Debug\net9.0\ATIVIDADE13.pdb
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\obj\Debug\net9.0\ATIVIDADE13.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Orientação á objetos\ATIVIDADE13\obj\Debug\net9.0\ref\ATIVIDADE13.dll
